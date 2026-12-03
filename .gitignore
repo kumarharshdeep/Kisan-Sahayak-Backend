@@ -1,0 +1,18 @@
+﻿# Private configuration and credentials
+db.php
+ai-config.php
+.env
+.env.*
+
+# User uploads and private data
+uploads/
+storage/
+logs/
+
+# Log and temporary files
+*.log
+*.tmp
+
+# System files
+.DS_Store
+Thumbs.db
